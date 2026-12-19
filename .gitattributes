@@ -1,3 +1,6 @@
-# Keep incubator Markdown line endings consistent across Git checkouts.
+# Keep distributed prompts, skills and helpers stable across checkouts.
 项目孵化器/*.md text eol=lf
 学习项目孵化器/*.md text eol=lf
+skills/**/*.md text eol=lf
+skills/**/*.py text eol=lf
+tools/*.py text eol=lf

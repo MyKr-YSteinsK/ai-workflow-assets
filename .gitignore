@@ -30,3 +30,6 @@ Desktop.ini
 *.swo
 *.tmp
 *.log
+
+# Private examples used only for local design review
+/参考PPT/
